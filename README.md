@@ -1,5 +1,92 @@
 ## Lisk Speedrun Challenge ✨
 
-Where i accept the challenge to learn blockchain development on Lisk in 6 progresive weeks
+Learning blockchain development on Lisk across progressive weekly goals.
 
-- [Week 1: ERC20 and ERC721](./week-1/)
+## Table of Contents
+
+- [Lisk Speedrun Challenge ✨](#lisk-speedrun-challenge-)
+- [Table of Contents](#table-of-contents)
+- [Week 1 — ERC20 \& ERC721](#week-1--erc20--erc721)
+- [Quick commands](#quick-commands)
+- [Notes on verification](#notes-on-verification)
+- [Thanks](#thanks)
+<!-- - [Future weeks (template)](#future-weeks-template)
+  - [Week N — ](#week-n--) -->
+
+---
+
+## Week 1 — ERC20 & ERC721
+
+Summary
+
+- 💻 Set up the dev environment (repo workspace uses Hardhat)
+- 🪙 Built and deployed an ERC20 token (in my example: `CoolLiskToken.sol`)
+- 🎨 Created and verified an ERC721 NFT (in my example: `CoolLiskNFT.sol`)
+- 🔍 Verified both contracts with automated verification
+
+What I did
+
+1. Initialize project and workspace using the Hardhat package
+2. Implemented `CoolLiskToken.sol` (ERC20 example) and `CoolLiskNFT.sol` (ERC721 example).
+3. Deployed to Lisk Sepolia and stored deployment artifacts under `packages/hardhat/deployments/liskSepolia`.
+
+Why this week was great
+
+- The workflow is familiar to EVM developers while tailored for Lisk testnets.
+- Contract verification automated via Etherscan-like services using an API key.
+
+---
+
+## Quick commands
+
+Run these from the repository root.
+
+Compile (Hardhat):
+
+```bash
+yarn compile
+```
+
+Run tests for contracts:
+
+```bash
+yarn test
+```
+
+Start a local Hardhat node:
+
+```bash
+yarn chain
+```
+
+Deploy contracts (interactive deploy script in the Hardhat workspace):
+
+```bash
+yarn deploy
+```
+
+---
+
+## Notes on verification
+
+- The Hardhat workspace includes a `verify` script and support for Etherscan-like verification (`hardhat etherscan-verify`). On Lisk Sepolia (Blockscout) you can verify contracts by providing the same compiler settings and constructor arguments used during deployment. See `packages/hardhat/hardhat.config.ts` and the deployed artifacts in `packages/hardhat/deployments/liskSepolia` for exact values.
+
+---
+
+## Thanks
+
+Big thanks to @LiskSEA and the community on Telegram for help and resources.
+
+<!-- ---
+
+## Future weeks (template)
+
+Use this template to add following weeks. Add a TOC entry above and a corresponding section below.
+
+### Week N — <short title>
+
+- Goals
+- What I did
+- Notes / Links
+
+--- -->
