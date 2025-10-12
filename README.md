@@ -8,6 +8,7 @@ Learning blockchain development on Lisk across progressive weekly goals.
 - [Table of Contents](#table-of-contents)
 - [Week 1 — ERC20 \& ERC721](#week-1--erc20--erc721)
 - [Week 2 — Frontend Integration](#week-2--frontend-integration)
+- [Week 3 — Contract Events \& Transaction History](#week-3--contract-events--transaction-history)
 - [Quick commands](#quick-commands)
 - [Notes on verification](#notes-on-verification)
 - [Thanks](#thanks)
@@ -60,6 +61,32 @@ Why this week was great
 - It bridged the gap between backend (smart contracts) and frontend.
 - Seeing live on-chain interactions on **Lisk Sepolia** was rewarding.
 - The scaffold approach made experimenting with dApp structure intuitive.
+
+---
+
+## Week 3 — Contract Events & Transaction History
+
+Summary
+
+- 📜 Built an **Events Page** to display live on-chain activity.
+- 🧩 Displayed ERC20 token transfers and ERC721 mint/transfer events.
+- 🔎 Added simple filters and tab-based navigation.
+- ⚡ Integrated real-time event updates with `useScaffoldEventHistory`.
+- 🌍 Deployed updated frontend to **Vercel** with `/events` route.
+
+What I did
+
+1. Created a new page `/events` using React + TypeScript.
+2. Used the `useScaffoldEventHistory` hook to fetch and listen to contract events from Lisk Sepolia.
+3. Added tab switching between ERC20 and ERC721 event views.
+4. Displayed data in a table (from, to, amount/tokenId, block, tx link).
+5. Deployed the live version to Vercel and verified real-time updates.
+
+Why this week was great
+
+- It’s the first time seeing **contract logs visualized in real time**.
+- Learned how to consume blockchain event data efficiently.
+- Improved the UI for users to explore **transaction history** directly.
 
 ---
 
