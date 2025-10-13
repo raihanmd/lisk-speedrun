@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { CopyToClipboard } from "react-copy-to-clipboard";
 import { Address as AddressType, getAddress, isAddress } from "viem";
 import { hardhat } from "viem/chains";
 import { useEnsAvatar, useEnsName } from "wagmi";
@@ -50,6 +49,12 @@ export const Address = ({ address, disableAddressLink, format, size = "base" }: 
     chainId: 1,
     cacheTime: 30_000,
   });
+
+  const handleClick = () => {
+    navigator.clipboard.writeText(checkSumAddress);
+    setAddressCopied(true);
+    setTimeout(() => setAddressCopied(false), 800);
+  };
 
   // We need to apply this pattern to avoid Hydration errors.
   useEffect(() => {
@@ -116,20 +121,12 @@ export const Address = ({ address, disableAddressLink, format, size = "base" }: 
           aria-hidden="true"
         />
       ) : (
-        <CopyToClipboard
-          text={checkSumAddress}
-          onCopy={() => {
-            setAddressCopied(true);
-            setTimeout(() => {
-              setAddressCopied(false);
-            }, 800);
-          }}
-        >
+        <button className="text-transparent" onClick={handleClick}>
           <DocumentDuplicateIcon
             className="ml-1.5 text-xl font-normal text-sky-600 h-5 w-5 cursor-pointer"
             aria-hidden="true"
           />
-        </CopyToClipboard>
+        </button>
       )}
     </div>
   );
