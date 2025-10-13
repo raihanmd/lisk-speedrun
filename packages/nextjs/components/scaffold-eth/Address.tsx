@@ -51,7 +51,7 @@ export const Address = ({ address, disableAddressLink, format, size = "base" }: 
   });
 
   const handleClick = () => {
-    navigator.clipboard.writeText(checkSumAddress);
+    navigator.clipboard.writeText(checkSumAddress || "");
     setAddressCopied(true);
     setTimeout(() => setAddressCopied(false), 800);
   };
