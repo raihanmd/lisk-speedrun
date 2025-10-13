@@ -1,6 +1,7 @@
+import { defineChain as defineThirdwebChain } from "thirdweb";
 import { defineChain } from "viem";
 
-export const liskSepolia = /*#__PURE__*/ defineChain({
+export const liskSepolia = defineChain({
   id: 4202,
   network: "lisk-sepolia",
   name: "Lisk Sepolia Testnet",
@@ -23,5 +24,23 @@ export const liskSepolia = /*#__PURE__*/ defineChain({
       url: "https://sepolia-blockscout.lisk.com",
     },
   },
+  testnet: true,
+});
+
+export const liskSepoliaThirdweb = defineThirdwebChain({
+  id: 4202,
+  name: "Lisk Sepolia",
+  nativeCurrency: {
+    name: "Sepolia Ether",
+    symbol: "ETH",
+    decimals: 18,
+  },
+  rpc: "https://rpc.sepolia-api.lisk.com",
+  blockExplorers: [
+    {
+      name: "Blockscout",
+      url: "https://sepolia-blockscout.lisk.com",
+    },
+  ],
   testnet: true,
 });
