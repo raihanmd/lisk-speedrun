@@ -30,6 +30,8 @@ export const displayTxResult = (
         return "Ξ" + formatEther(displayContent);
       }
     } catch (e) {
+      console.log(e);
+
       return "Ξ" + formatEther(displayContent);
     }
   }
