@@ -2,6 +2,11 @@
   "name": "@se-2/nextjs",
   "private": true,
   "version": "0.1.0",
+  "resolutions": {
+    "secp256k1": "npm:@noble/secp256k1@^1.7.1",
+    "@redstone-finance/protocol/secp256k1": "npm:@noble/secp256k1@^1.7.1",
+    "ethereum-cryptography": "^2.1.3"
+  },
   "scripts": {
     "dev": "next dev",
     "start": "next dev",
@@ -11,7 +16,8 @@
     "format": "prettier --write . '!(node_modules|.next|contracts)/**/*'",
     "check-types": "tsc --noEmit --incremental",
     "vercel": "vercel",
-    "vercel:yolo": "vercel --build-env NEXT_PUBLIC_IGNORE_BUILD_ERROR=true"
+    "vercel:yolo": "vercel --build-env NEXT_PUBLIC_IGNORE_BUILD_ERROR=true",
+    "postinstall": "echo 'Dependencies installed'"
   },
   "dependencies": {
     "@ethersproject/providers": "^5.7.2",
@@ -24,6 +30,7 @@
     "blo": "^1.0.1",
     "daisyui": "4.5.0",
     "ethers": "^5.7.2",
+    "ethereum-cryptography": "^2.1.3",
     "next": "^14.0.4",
     "next-themes": "^0.2.1",
     "nprogress": "^0.2.0",
@@ -57,10 +64,5 @@
     "type-fest": "^4.6.0",
     "typescript": "^5.1.6",
     "vercel": "^32.4.1"
-  },
-  "resolutions": {
-    "secp256k1": "npm:@noble/secp256k1@^1.7.1",
-    "@redstone-finance/protocol/secp256k1": "npm:@noble/secp256k1@^1.7.1",
-    "ethereum-cryptography": "^2.1.3"
   }
 }
