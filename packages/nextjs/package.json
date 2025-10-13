@@ -57,5 +57,10 @@
     "type-fest": "^4.6.0",
     "typescript": "^5.1.6",
     "vercel": "^32.4.1"
+  },
+  "resolutions": {
+    "secp256k1": "npm:@noble/secp256k1@^1.7.1",
+    "@redstone-finance/protocol/secp256k1": "npm:@noble/secp256k1@^1.7.1",
+    "ethereum-cryptography": "^2.1.3"
   }
 }
