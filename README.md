@@ -9,6 +9,7 @@ Learning blockchain development on Lisk across progressive weekly goals.
 - [Week 1 — ERC20 \& ERC721](#week-1--erc20--erc721)
 - [Week 2 — Frontend Integration](#week-2--frontend-integration)
 - [Week 3 — Contract Events \& Transaction History](#week-3--contract-events--transaction-history)
+- [Week 4 — Contract Events \& Transaction History](#week-4--contract-events--transaction-history)
 - [Quick commands](#quick-commands)
 - [Notes on verification](#notes-on-verification)
 - [Thanks](#thanks)
@@ -87,6 +88,29 @@ Why this week was great
 - It’s the first time seeing **contract logs visualized in real time**.
 - Learned how to consume blockchain event data efficiently.
 - Improved the UI for users to explore **transaction history** directly.
+
+---
+
+## Week 4 — Contract Events & Transaction History
+
+Summary
+
+Week 4 was all about **making smart contracts smarter** and **users lazier** (in a good way 😎).  
+We integrated **real-time oracle price feeds** for ETH & BTC and implemented **ERC-4337 gasless Smart Wallets**, so users can interact with dApps without paying gas.
+
+What I Did
+
+- Built a **PriceFeed contract** using RedStone Pull for live crypto prices 🔮
+- Created a **frontend page** to display ETH & BTC prices with auto-refresh every 30 seconds
+- Integrated **thirdweb Smart Wallets** for fully gasless NFT minting ⛽
+- Demoed existing **MyNFT/MyToken contracts** with zero modifications
+
+Why This Week Was Great
+
+- Users can see **live prices** without leaving the dApp 📊
+- **Mint NFTs for $0 gas**
+- ERC-4337 proves your old contracts can **level up** without touching a line of code
+- Learned the magic behind **oracles + account abstraction**, basically Web3 wizardry 🧙‍♂️✨
 
 ---
 
