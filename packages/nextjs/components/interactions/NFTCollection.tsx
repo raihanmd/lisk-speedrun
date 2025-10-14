@@ -29,13 +29,13 @@ export const NFTCollection = () => {
   const { data: userBalance, isLoading: userBalanceLoading } = useScaffoldContractRead({
     contractName: "CoolLiskNFT",
     functionName: "balanceOf",
-    args: [connectedAddress],
+    args: [connectedAddress as `0x${string}`],
   });
 
   const { writeAsync: writeCoolLiskNFTAsync } = useScaffoldContractWrite({
     contractName: "CoolLiskNFT",
     functionName: "mint",
-    args: [mintToAddress || connectedAddress],
+    args: [(mintToAddress as `0x${string}`) || (connectedAddress as `0x${string}`)],
   });
 
   const isHeaderLoading = nftNameLoading || nftSymbolLoading || !nftName || !nftSymbol;
@@ -51,7 +51,7 @@ export const NFTCollection = () => {
     setIsMinting(true);
     try {
       await writeCoolLiskNFTAsync({
-        args: [targetAddress],
+        args: [targetAddress as `0x${string}`],
       });
       notification.success("NFT minted successfully!");
       setMintToAddress("");
