@@ -4,6 +4,7 @@ import {
   coinbaseWallet,
   ledgerWallet,
   metaMaskWallet,
+  rabbyWallet,
   rainbowWallet,
   safeWallet,
   walletConnectWallet,
@@ -50,6 +51,7 @@ export const appChains = configureChains(
 const walletsOptions = { chains: appChains.chains, projectId: scaffoldConfig.walletConnectProjectId };
 const wallets = [
   metaMaskWallet({ ...walletsOptions, shimDisconnect: true }),
+  rabbyWallet(walletsOptions),
   walletConnectWallet(walletsOptions),
   ledgerWallet(walletsOptions),
   braveWallet(walletsOptions),

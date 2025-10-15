@@ -4,7 +4,15 @@ import React, { useCallback, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Logo } from "./Logo";
-import { Bars3Icon, BugAntIcon, ClockIcon, CubeIcon, CurrencyDollarIcon, HomeIcon } from "@heroicons/react/24/outline";
+import {
+  Bars3Icon,
+  BugAntIcon,
+  ClockIcon,
+  CubeIcon,
+  CurrencyDollarIcon,
+  HomeIcon,
+  ShoppingBagIcon,
+} from "@heroicons/react/24/outline";
 import {
   DappConsoleButton,
   FaucetButton,
@@ -40,6 +48,11 @@ export const menuLinks: HeaderMenuLink[] = [
     label: "Gasless",
     href: "/gasless",
     icon: <CurrencyDollarIcon className="h-4 w-4" />,
+  },
+  {
+    label: "Marketplace",
+    href: "/marketplace",
+    icon: <ShoppingBagIcon className="h-4 w-4" />,
   },
   {
     label: "Debug Contracts",

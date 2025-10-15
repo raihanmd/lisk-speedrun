@@ -10,6 +10,7 @@ Learning blockchain development on Lisk across progressive weekly goals.
 - [Week 2 — Frontend Integration](#week-2--frontend-integration)
 - [Week 3 — Contract Events \& Transaction History](#week-3--contract-events--transaction-history)
 - [Week 4 — Contract Events \& Transaction History](#week-4--contract-events--transaction-history)
+- [Week 5 — NFT Marketplace](#week-5--nft-marketplace)
 - [Quick commands](#quick-commands)
 - [Notes on verification](#notes-on-verification)
 - [Thanks](#thanks)
@@ -111,6 +112,27 @@ Why This Week Was Great
 - **Mint NFTs for $0 gas**
 - ERC-4337 proves your old contracts can **level up** without touching a line of code
 - Learned the magic behind **oracles + account abstraction**, basically Web3 wizardry 🧙‍♂️✨
+
+---
+
+## Week 5 — NFT Marketplace
+
+Summary
+
+This week focused on building a fully functional **NFT Marketplace** on **Lisk Sepolia**, combining all previous challenges (ERC721, event listeners, oracle integration) into a single on-chain app.
+
+What I Did
+
+- Developed `NFTMarketplace.sol` with listing, buying, and canceling logic
+- Integrated **RedStone Oracle** for real-time ETH → USD price conversion
+- Built marketplace frontend using **Next.js + Scaffold-Lisk hooks**
+- Verified contract and tested full flow (mint → list → buy → cancel)
+
+Why This Week Was Great
+
+- It felt like everything from past weeks came full circle — now I can _mint, view, and even trade_ NFTs directly on one site.
+- Seeing real-time USD prices on my NFTs was surprisingly satisfying.
+- The marketplace works smoothly, gas-efficient, and no escrow needed. ⚡
 
 ---
 
