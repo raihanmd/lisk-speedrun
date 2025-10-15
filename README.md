@@ -9,7 +9,7 @@ Learning blockchain development on Lisk across progressive weekly goals.
 - [Week 1 — ERC20 \& ERC721](#week-1--erc20--erc721)
 - [Week 2 — Frontend Integration](#week-2--frontend-integration)
 - [Week 3 — Contract Events \& Transaction History](#week-3--contract-events--transaction-history)
-- [Week 4 — Contract Events \& Transaction History](#week-4--contract-events--transaction-history)
+- [Week 4 — ERC-4337](#week-4--erc-4337)
 - [Week 5 — NFT Marketplace](#week-5--nft-marketplace)
 - [Quick commands](#quick-commands)
 - [Notes on verification](#notes-on-verification)
@@ -92,7 +92,7 @@ Why this week was great
 
 ---
 
-## Week 4 — Contract Events & Transaction History
+## Week 4 — ERC-4337
 
 Summary
 
